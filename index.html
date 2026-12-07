@@ -1,6 +1,12 @@
 <!DOCTYPE html>
-
-<html lang="ja"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>自己紹介ページ</title>     <link rel="stylesheet" href="style.css"> </head> <body>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介ページ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
 <header>
     <h1>ぜんの自己紹介</h1>
@@ -19,18 +25,18 @@
 
 <main>
 
+    <!-- 自己紹介 -->
     <section id="profile">
         <h2>自己紹介</h2>
         <p>こんにちは。ゲームと猫が好きです。</p>
     </section>
 
+    <!-- 好きなもの -->
     <section id="likes">
         <h2>好きなもの</h2>
-        <ul>
-            <li>猫</li>
-            <li>ゲーム</li>
-            <li>野球</li>
-        </ul>
+
+        <!-- JavaScriptでおすすめカードを追加する箱 -->
+        <div id="recommend"></div>
 
         <h2>おすすめのWebページ</h2>
         <p>
@@ -38,6 +44,7 @@
         </p>
     </section>
 
+    <!-- 休日の過ごし方 -->
     <section id="holiday">
         <h2>休日の過ごし方</h2>
         <ul>
@@ -48,6 +55,7 @@
         </ul>
     </section>
 
+    <!-- 1週間の予定 -->
     <section id="schedule">
         <h2>1週間の予定</h2>
 
@@ -71,6 +79,7 @@
         </table>
     </section>
 
+    <!-- 感想を送る -->
     <section id="contact">
         <h2>このページの感想を送る</h2>
 
@@ -100,15 +109,29 @@
         </form>
     </section>
 
-    <!-- 質問コーナー -->
+    <!-- あいさつコーナー -->
     <section>
-        <h2 id="ask">質問コーナー</h2>
+        <h2>あいさつコーナー</h2>
 
         <p>名前を入れて、ボタンを押してください。</p>
 
         <input type="text" id="guest-name">
 
-        <button onclick="greet()">あいさつする</button>
+        <button type="button" onclick="window.greet()">あいさつする</button>
+
+        <p id="greet-reply"></p>
+    </section>
+
+    <!-- 質問コーナー -->
+    <section id="ask">
+        <h2>質問コーナー</h2>
+
+        <p>聞きたいことを入力してください。</p>
+
+        <input type="text" id="question"
+               placeholder="例：趣味は？">
+
+        <button type="button" onclick="window.answer()">質問する</button>
 
         <p id="reply"></p>
     </section>
@@ -120,6 +143,6 @@
 </footer>
 
 <script src="js/main.js"></script>
-```
 
-\</body> \</html>
+</body>
+</html>

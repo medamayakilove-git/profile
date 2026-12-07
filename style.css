@@ -100,3 +100,30 @@ footer {
         gap: 8px;
     }
 }
+
+/* 答えられないときの文字色 */
+.unknown {
+    color: gray;
+}
+
+/* おすすめカード */
+.card {
+    background-color: #f0f8ff;
+    border: 2px solid lightblue;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+/* カードの名前 */
+.card h3 {
+    color: blue;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* カードの紹介文 */
+.card p {
+    margin-bottom: 0;
+    line-height: 1.6;
+}
